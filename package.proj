@@ -1,0 +1,5 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <UsingTask TaskName="GenerateFileManifest" AssemblyFile="bin/sdk/microsoft.vssdk.buildtools.17.14.2142/tools/vssdk/Microsoft.VisualStudio.Sdk.BuildTasks.dll"/>
+  <ItemGroup><Payload Include="bin/EncodingSwitcher.dll"><TargetPath>EncodingSwitcher.dll</TargetPath></Payload></ItemGroup>
+  <Target Name="Package"><GenerateFileManifest FileItems="@(Payload)" FileManifest="bin/files.xml"/></Target>
+</Project>

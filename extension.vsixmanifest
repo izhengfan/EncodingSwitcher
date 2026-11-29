@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011">
+  <Metadata>
+    <Identity Id="EncodingSwitcher.1a246932-74a5-4760-a440-523e0450656b" Version="1.2.0" Language="en-US" Publisher="EncodingSwitcher" />
+    <DisplayName>Encoding Switcher for VS2022</DisplayName>
+    <Description xml:space="preserve">View the file encoding in the editor and reopen or save the file with another encoding.</Description>
+  </Metadata>
+  <Installation><InstallationTarget Id="Microsoft.VisualStudio.Community" Version="[17.0,18.0)"><ProductArchitecture>amd64</ProductArchitecture></InstallationTarget></Installation>
+  <Dependencies/>
+  <Prerequisites><Prerequisite Id="Microsoft.VisualStudio.Component.CoreEditor" Version="[17.0,18.0)" DisplayName="Visual Studio core editor"/></Prerequisites>
+  <Assets><Asset Type="Microsoft.VisualStudio.MefComponent" Path="EncodingSwitcher.dll"/></Assets>
+</PackageManifest>
+
+
+

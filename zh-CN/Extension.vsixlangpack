@@ -1,0 +1,6 @@
+<PackageLanguagePackManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011">
+  <Metadata>
+    <DisplayName>Encoding Switcher for VS2022</DisplayName>
+    <Description>在编辑器右下角查看编码、以编码重新打开或保存文件。</Description>
+  </Metadata>
+</PackageLanguagePackManifest>
